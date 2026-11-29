@@ -18,6 +18,28 @@ The ETDH is one of several migratory herds in California. Their winter range is 
 
 A number of studies have been conducted to examine the impact of wildfires on deer in California. The data remains limited, because such studies cannot be planned for and have occurred largely when studies have been established in or near a region that experienced a wildfire and researchers were able to pivot or expand their data collection to capture fire-related data. Deer have been generally observed to vacate burned sites in favor of unburned sites in the period immediately after a fire. The timeline of return of deer to a burned site depends on the regeneration of vegetation but may also be impacted by the suitability of the burned habitat to facilitate predator avoidance. Forage quantity for mule deer has been observed to decrease in the first year after a fire and increase in subsequent years, sometimes with higher quantities in the first several years before returning to pre-fire quantities. [9] Some work has suggested that mule deer are considered resilient to wildfire and may benefit from vegetation changes driven by wildfires, depending on the fire size and severity. It has also been shown that while the deer flee a fire area for adjacent territory during the event, the change in presence density to the adjacent areas does not persist in subsequent years, which may indicate a return to the fire area or the selection of a different area to inhabit. [11] Studies examining mule deer migratory behavior have revealed that mule deer generally migrate along “traditional routes” and return to the same seasonal ranges on either end of those migrations. [12] Furthermore, while many migratory large herbivores have demonstrated plasticity to their migratory status and migratory routes, mule deer have been observed not to have the same degree of flexibility and have demonstrated strong adherence to their migration routes from year to year. [13] This makes mule deer potentially more susceptible to the impacts of wildfires and other human activity within their migratory ranges. 
 
+Data collected to explore the impact of the Dixie Fire on mule deer in northern California consisted of:
+* geographic boundary for the Dixie Fire,
+* geographic boundaries for the California counties encompassing the fire and the adjacent counties,
+* mule deer observations from the Global Biodiversity Information Facility (GBIF), and
+* Normalized Difference Vegetation Index (NDVI) data
+
+The geographic boundary for the Dixie Fire was downloaded from the CAL FIRE / CA REST API for historical fires [14]. There were multiple fire events that downloaded with the fire name of "Dixie" so the data was further filtered to only retain the dataset tagged with the year 2021. Geographic boundaries for California counties were downloaded from Open Street Map by specifying county names. The counties selected included the five counties that were impacted by the Dixie Fire (Butte, Lassen, Plumas, Shasta, and Tehama) as well as the next county adjacent to each of those counties, including Washoe County, Nevada, which is the county adjacent to Lassen County, CA to the east. Three different geometry sets were configured to support the analysis. The first was just the fire boundary. The second was all of the selected counties. The third set subtracted the fire boundary from the selected counties and made the area within the fire boundary its own geometry and adjusted the geometries of the impacted counties to only the non-fire areas. (Figure 3)
+
+Figure 3. Selected counties impacted by the Dixie Fire and the adjacent counties
+
+Mule deer observations were downloaded from GBIF for the species _Odocoileus hemionus_ in the United States from 2019 to 2025. Mule deer observations were then filtered by assigning the geographic data from the selected California counties and the wildfire boundary. Observations were calculated for months (with year specified) and geographic regions. The data was normalized by date and region. The normalized occurrence data was then plotted by month and region (counties plus fire area) visualize the distribution and periodicity of mule deer presence within the regions (Figure 4). 
+
+Figure 4. Mule Deer normalized occurrence totals by geographic region and month 
+
+Figure 5 shows the normalized occurrences for the fire boundary only. This plot shows that mule deer would only be expected to be present within the fire boundary between the months of April and August, which aligns with mule deer summer range of May through September. The plot also shows no reported observances of mule deer within the fire boundary during the months of the Dixie Fire (July through October). This is not unexpected though it is not possible to ascertain if the zero values are due to the evacuation of animals due to the fire or due to the fact that observers would not have been allowed within the fire boundary to attempt to collect observation data. Regardless of the cause, the data from the years around the fire year show that the observations for those months are not consistent with established patterns of observations. 
+
+Figure 5. Mule deer normalized occurrence totals for the Dixie Fire boundary 
+
+NDVI data was downloaded using the geometries discussed above to facilitate examination of NDVI values within and outside of the fire boundary. The data selected also covered the period of 2019 to 2025 to align with the animal observation data. 
+
+
+
 #### References
 1. California Department of Forestry and Fire Protection. (n.d.). Dixie Fire. Retrieved 11 2026, from California Department of Forestry and Fire Protection: https://www.fire.ca.gov/incidents/2021/7/13/dixie-fire
 2. California Public Utilities Commission. (2023). Incident Number W20210713-01. Incident Investigation Report, Wildfire Safety and Enforcement Division, Safety and Enforcement Division. Retrieved 11 22, 2026, from https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-and-enforcement-division/investigations-wildfires/dixie-fire-investigation-report.pdf
@@ -32,6 +54,7 @@ A number of studies have been conducted to examine the impact of wildfires on de
 11. Brazeal, J. L., Sollmann, R., & Sacks, B. N. (2021). Noninvasive genetic surveys before and after a megafire detect displacement of migratory mule deer. bioRxiv. doi:10.1101/2021.05.21.445205
 12. Lendrum, P. E., Anderson Jr., C. R., Monteith, K. L., Jenks, J. A., & Bowyer, R. T. (2013). Migrating Mule Deer: Effects of Anthropogenically Altered Landscapes. PLoS ONE, 8(5). doi:10.1371/journal.pone.0064548
 13. Sawyer, H., Merkle, J. A., Middleton, A. D., Dwinnell, S. P., & Monteith, K. L. (2019). Migratory plasticity is not ubiquitious among large herbivores. Journal of Animal Ecology, 88(3), 450-460. doi:10.1111/1365-2656.12926
+14. California Department of Forestry and Fire Protection. (2025, 5). Historical Wildland Fire Perimeters: California Fire Perimeters (all). Retrieved from California State Geoportal: https://gis.data.ca.gov/datasets/CALFIRE-Forestry::california-fire-perimeters-all/about
 
 
 
