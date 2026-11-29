@@ -16,6 +16,8 @@ Figure 2. Overlap of the East Tehama deer herd ranges with the boundary of the D
 
 The ETDH is one of several migratory herds in California. Their winter range is in eastern Tehama and north-central Butte counties. They reside there from October to April. Their summer range is in eastern Tehama, western Plumas, northeastern Butte, northwestern Lassen, and southeastern Shasta counties. They are in residence in the summer range from May to September. Migration studies have shown fall migrations to span from late August to early November with stopovers falling mostly in September and the average migration period, including stopover time, taking 30 days. From the same study, spring migrations spanned from mid-March to late May with stopovers falling mostly in April and the average migration period taking 21 days. ETDH deer are noted to migrate longer distances than many other herds in California. The referenced study data saw migration distances averaging 69 km with specific routes ranging from 38 to 101 km. [10] 
 
+A number of studies have been conducted to examine the impact of wildfires on deer in California. The data remains limited, because such studies cannot be planned for and have occurred largely when studies have been established in or near a region that experienced a wildfire and researchers were able to pivot or expand their data collection to capture fire-related data. Deer have been generally observed to vacate burned sites in favor of unburned sites in the period immediately after a fire. The timeline of return of deer to a burned site depends on the regeneration of vegetation but may also be impacted by the suitability of the burned habitat to facilitate predator avoidance. Forage quantity for mule deer has been observed to decrease in the first year after a fire and increase in subsequent years, sometimes with higher quantities in the first several years before returning to pre-fire quantities. [9] Some work has suggested that mule deer are considered resilient to wildfire and may benefit from vegetation changes driven by wildfires, depending on the fire size and severity. It has also been shown that while the deer flee a fire area for adjacent territory during the event, the change in presence density to the adjacent areas does not persist in subsequent years, which may indicate a return to the fire area or the selection of a different area to inhabit. [11] Studies examining mule deer migratory behavior have revealed that mule deer generally migrate along “traditional routes” and return to the same seasonal ranges on either end of those migrations. [12] Furthermore, while many migratory large herbivores have demonstrated plasticity to their migratory status and migratory routes, mule deer have been observed not to have the same degree of flexibility and have demonstrated strong adherence to their migration routes from year to year. [13] This makes mule deer potentially more susceptible to the impacts of wildfires and other human activity within their migratory ranges. 
+
 #### References
 1. California Department of Forestry and Fire Protection. (n.d.). Dixie Fire. Retrieved 11 2026, from California Department of Forestry and Fire Protection: https://www.fire.ca.gov/incidents/2021/7/13/dixie-fire
 2. California Public Utilities Commission. (2023). Incident Number W20210713-01. Incident Investigation Report, Wildfire Safety and Enforcement Division, Safety and Enforcement Division. Retrieved 11 22, 2026, from https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-and-enforcement-division/investigations-wildfires/dixie-fire-investigation-report.pdf
@@ -27,17 +29,20 @@ The ETDH is one of several migratory herds in California. Their winter range is 
 8. Western Fire Chiefs Association. (2025, 1 22). History of California Wildfires. Retrieved from Western Fire Chiefs Association: https://wfca.com/wildfire-articles/history-of-california-wildfires/
 9. White, C. Q., Bush, J. P., & Sacks, B. N. (2023). Deer dietary responses to wildfire: Optimal foraging, individual specialization, or opportunism? Molecular Ecology. doi:10.1111/mec.17185
 10. Hill, S. C., & Figura, P. J. (2020). Migration and Seasonal Ranges of the Eastern Tehama deer herd in Northern California. California Fish and Wildlife, 106(2), 170-185.
+11. Brazeal, J. L., Sollmann, R., & Sacks, B. N. (2021). Noninvasive genetic surveys before and after a megafire detect displacement of migratory mule deer. bioRxiv. doi:10.1101/2021.05.21.445205
+12. Lendrum, P. E., Anderson Jr., C. R., Monteith, K. L., Jenks, J. A., & Bowyer, R. T. (2013). Migrating Mule Deer: Effects of Anthropogenically Altered Landscapes. PLoS ONE, 8(5). doi:10.1371/journal.pone.0064548
+13. Sawyer, H., Merkle, J. A., Middleton, A. D., Dwinnell, S. P., & Monteith, K. L. (2019). Migratory plasticity is not ubiquitious among large herbivores. Journal of Animal Ecology, 88(3), 450-460. doi:10.1111/1365-2656.12926
 
 
-Brazeal, J. L., Sollmann, R., & Sacks, B. N. (2021). Noninvasive genetic surveys before and after a megafire detect displacement of migratory mule deer. bioRxiv. doi:10.1101/2021.05.21.445205
 
 
 
 
 
-Lendrum, P. E., Anderson Jr., C. R., Monteith, K. L., Jenks, J. A., & Bowyer, R. T. (2013). Migrating Mule Deer: Effects of Anthropogenically Altered Landscapes. PLoS ONE, 8(5). doi:10.1371/journal.pone.0064548
 
-Sawyer, H., Merkle, J. A., Middleton, A. D., Dwinnell, S. P., & Monteith, K. L. (2019). Migratory plasticity is not ubiquitious among large herbivores. Journal of Animal Ecology, 88(3), 450-460. doi:10.1111/1365-2656.12926
+
+
+
 
 Tutella, F. (2022, June 27). California's Dixie Fire shows impact of legacy effects, prescribed burns. Retrieved from Penn State Earth and Mineral Sciences: https://www.psu.edu/news/earth-and-mineral-sciences/story/californias-dixie-fire-shows-impact-legacy-effects-prescribed
 
