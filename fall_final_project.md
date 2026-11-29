@@ -8,6 +8,13 @@ Figure 1. Dixie Fire boundary across five California counties
 
 There are a number of factors that contributed to the severity of the Dixie Fire. The Dixie Fire occurred during the hottest recorded summer to date in 2021. The two years leading up to the fire were characterized by below average precipitation (<50%) and an early spring snowmelt, conditions which are recognized as contributory to rapid fire spread and extreme fire behavior. The Dixie Fire was categorized as a “plume-driven Mega fire.” [4] A plume-dominated wildland fire is defined as a “wildland fire whose activity id determined by the convection column” and the convection column is defined as “The rising column of gases, smoke, fly ash, particulates, and other debris produced by a fire. The column has a strong vertical component indicating that buoyant forces override the ambient surface wind.” [5] A plume-driven fire effectively creates its own weather and that weather can create situations where the plume can sustain existing burning areas and also extend the fire well beyond current boundaries by lofting embers away from the source fire. [6, 7]
 
+The Dixie Fire is one of several recent "Mega fires" that have been characteristic of wildfire seasons in recent years. Per the Western Fire Chiefs Association, the earliest known wildfire in California history was in 1889. This fire burned around 300,000 acres and held the distinction of being the largest acreage burned in state history until 2018. [8] Since 2018, California wildfires have increased in frequency, size, and severity. With these increases, the impact to California wildlife has also grown. 
+
+Deer are found throughout the state of California and as a result Mule deer are considered a “useful” study species for effects of wildfire due to their abundance and distribution across many forest ecosystems. [9] They are often highlighted as a representative species for identifying habitat and wildlife impacts and management considerations. Mule deer (_Odocoileus hemionus_) are the primary species of deer observed in California. There are several subspecies of mule deer and specifically two subspecies of mule deer found in northern California, _Odocoileus hemionus columbianus_ or Columbian black-tailed deer and _Odocoileus hemionus hemionus_ called Rocky Mountain mule deer or sometimes just mule deer. The footprint of the Dixie Fire overlaps with the same counties that encompass the habitat of the East Tehama deer herd (ETDH). (Figure 2) The ETDH is primarily comprised of the black-tailed deer subspecies and also California's largest migratory population of deer. 
+
+Figure 2. Overlap of the East Tehama deer herd ranges with the boundary of the Dixie Fire (2021)
+
+The ETDH is one of several migratory herds in California. Their winter range is in eastern Tehama and north-central Butte counties. They reside there from October to April. Their summer range is in eastern Tehama, western Plumas, northeastern Butte, northwestern Lassen, and southeastern Shasta counties. They are in residence in the summer range from May to September. Migration studies have shown fall migrations to span from late August to early November with stopovers falling mostly in September and the average migration period, including stopover time, taking 30 days. From the same study, spring migrations spanned from mid-March to late May with stopovers falling mostly in April and the average migration period taking 21 days. ETDH deer are noted to migrate longer distances than many other herds in California. The referenced study data saw migration distances averaging 69 km with specific routes ranging from 38 to 101 km. [10] 
 
 #### References
 1. California Department of Forestry and Fire Protection. (n.d.). Dixie Fire. Retrieved 11 2026, from California Department of Forestry and Fire Protection: https://www.fire.ca.gov/incidents/2021/7/13/dixie-fire
@@ -17,13 +24,16 @@ There are a number of factors that contributed to the severity of the Dixie Fire
 5. National Wildfire Coordinating Group. (2026, 10 14). NWGC Glossary of Wildland Fire, PMS 205. Retrieved from National Wildfire Coordinating Group: https://www.nwcg.gov/publications/pms205/nwcg-glossary-of-wildland-fire-pms-205
 6. Lareau, N. (2025). Plume Dynamics Drive Extreme Long-Range Spotting During California's Dixie Fire. Journal of Geophysical Research: Atmospheres, 130(9). doi:https://doi.org/10.1029/2024JD043167
 7. Wageningen University and Research Centre. (2026, 10 11). Measuring wildfire plumes to predict extreme fire behavior. Retrieved from PreventionWeb: https://www.preventionweb.net/news/measuring-wildfire-plumes-predict-extreme-fire-behaviour
+8. Western Fire Chiefs Association. (2025, 1 22). History of California Wildfires. Retrieved from Western Fire Chiefs Association: https://wfca.com/wildfire-articles/history-of-california-wildfires/
+9. White, C. Q., Bush, J. P., & Sacks, B. N. (2023). Deer dietary responses to wildfire: Optimal foraging, individual specialization, or opportunism? Molecular Ecology. doi:10.1111/mec.17185
+10. Hill, S. C., & Figura, P. J. (2020). Migration and Seasonal Ranges of the Eastern Tehama deer herd in Northern California. California Fish and Wildlife, 106(2), 170-185.
 
 
 Brazeal, J. L., Sollmann, R., & Sacks, B. N. (2021). Noninvasive genetic surveys before and after a megafire detect displacement of migratory mule deer. bioRxiv. doi:10.1101/2021.05.21.445205
 
 
 
-Hill, S. C., & Figura, P. J. (2020). Migration and Seasonal Ranges of the Eastern Tehama deer herd in Northern California. California Fish and Wildlife, 106(2), 170-185.
+
 
 Lendrum, P. E., Anderson Jr., C. R., Monteith, K. L., Jenks, J. A., & Bowyer, R. T. (2013). Migrating Mule Deer: Effects of Anthropogenically Altered Landscapes. PLoS ONE, 8(5). doi:10.1371/journal.pone.0064548
 
@@ -31,5 +41,5 @@ Sawyer, H., Merkle, J. A., Middleton, A. D., Dwinnell, S. P., & Monteith, K. L. 
 
 Tutella, F. (2022, June 27). California's Dixie Fire shows impact of legacy effects, prescribed burns. Retrieved from Penn State Earth and Mineral Sciences: https://www.psu.edu/news/earth-and-mineral-sciences/story/californias-dixie-fire-shows-impact-legacy-effects-prescribed
 
-Western Fire Chiefs Association. (2025, 1 22). History of California Wildfires. Retrieved from Western Fire Chiefs Association: https://wfca.com/wildfire-articles/history-of-california-wildfires/
-White, C. Q., Bush, J. P., & Sacks, B. N. (2023). Deer dietary responses to wildfire: Optimal foraging, individual specialization, or opportunism? Molecular Ecology. doi:10.1111/mec.17185
+
+
