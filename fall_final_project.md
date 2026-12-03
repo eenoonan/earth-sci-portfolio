@@ -55,7 +55,8 @@ NDVI data was downloaded using the geometries discussed above to facilitate exam
 12. Lendrum, P. E., Anderson Jr., C. R., Monteith, K. L., Jenks, J. A., & Bowyer, R. T. (2013). Migrating Mule Deer: Effects of Anthropogenically Altered Landscapes. PLoS ONE, 8(5). doi:10.1371/journal.pone.0064548
 13. Sawyer, H., Merkle, J. A., Middleton, A. D., Dwinnell, S. P., & Monteith, K. L. (2019). Migratory plasticity is not ubiquitious among large herbivores. Journal of Animal Ecology, 88(3), 450-460. doi:10.1111/1365-2656.12926
 14. California Department of Forestry and Fire Protection. (2025, 5). Historical Wildland Fire Perimeters: California Fire Perimeters (all). Retrieved from California State Geoportal: https://gis.data.ca.gov/datasets/CALFIRE-Forestry::california-fire-perimeters-all/about
-15. Tutella, F. (2022, June 27). California's Dixie Fire shows impact of legacy effects, prescribed burns. Retrieved from Penn State Earth and Mineral Sciences: https://www.psu.edu/news/earth-and-mineral-sciences/story/californias-dixie-fire-shows-impact-legacy-effects-prescribed
-
-
+15. GBIF.org (8 November 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.r5rwbd
+16. OpenStreetMap contributors. (2026). OpenStreetMap database [Data sets for California, Nevada, and their counties pulled using OSMnx library in 2026-11]. OpenStreetMap Foundation. Available under the Open Data Commons Open Database License (ODbL) at https://www.openstreetmap.org
+17.  Boeing, G. (2025). Modeling and Analyzing Urban Networks and Amenities with OSMnx. Geographical Analysis, 57(4), 567–577. doi.org
+18. AppEEARS Team. (2026). Application for Extracting and Exploring Analysis Ready Samples (AppEEARS). Ver. 3.137. NASA EOSDIS Land Processes Distributed Active Archive Center (LP DAAC), USGS/Earth Resources Observation and Science (EROS) Center, Sioux Falls, South Dakota, USA. Accessed November 14, 2026. https://appeears.earthdatacloud.nasa.gov 
 
