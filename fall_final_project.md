@@ -31,12 +31,24 @@ Figure 3. Selected counties impacted by the Dixie Fire and the adjacent counties
 Mule deer observations were downloaded from GBIF for the species _Odocoileus hemionus_ in the United States from 2019 to 2025. Mule deer observations were then filtered by assigning the geographic data from the selected California counties and the wildfire boundary. Observations were calculated for months (with year specified) and geographic regions. The data was normalized by date and region. The normalized occurrence data was then plotted by month and region (counties plus fire area) visualize the distribution and periodicity of mule deer presence within the regions (Figure 4). 
 
 Figure 4. Mule Deer normalized occurrence totals by geographic region and month 
+Migratory behavior shows with the periodicity of occurrence values and changes to distributions across counties.
 
 Figure 5 shows the normalized occurrences for the fire boundary only. This plot shows that mule deer would only be expected to be present within the fire boundary between the months of April and August, which aligns with mule deer summer range of May through September. The plot also shows no reported observances of mule deer within the fire boundary during the months of the Dixie Fire (July through October). This is not unexpected though it is not possible to ascertain if the zero values are due to the evacuation of animals due to the fire or due to the fact that observers would not have been allowed within the fire boundary to attempt to collect observation data. Regardless of the cause, the data from the years around the fire year show that the observations for those months are not consistent with established patterns of observations. 
 
-Figure 5. Mule deer normalized occurrence totals for the Dixie Fire boundary 
+Figure 5. Mule deer normalized occurrence totals for the Dixie Fire boundary
+Mule deer presence within the fire boundary only occurs during the spring and summer months.
 
 NDVI data was downloaded using the geometries discussed above to facilitate examination of NDVI values within and outside of the fire boundary. The data selected also covered the period of 2019 to 2025 to align with the animal observation data. 
+
+The datasets collected spanned several years on either side of the Dixie Fire. This allowed examination of both the pre- and post-fire observations for animal observations and vegetation. Following preliminary data examination, several groupings became apparent as ways to focus further examination of the data. Chronologically, year groups were assigned of pre-fire (2019-2020), year of fire (2021), post-fire (2022-2023), and out years (2024-2025). For year groupings, mean values for each month in the contributing years were calculated and used as representative of that period. Additionally, two sets of month groups were identified: Dixie Fire months were July through October, the months the Dixie Fire was active, and Mule Deer Occupancy months were April through August, the months that the data (across any years surveyed) showed mule deer observations within the fire boundary. While data was collected for a total of fourteen counties, the focus was primarily on the five counties that experienced burned areas from the Dixie Fire, which also happen to be the counties that include the ETDH ranges. 
+
+Examination of the mule deer occurrences (normalized) across the primary counties of interest and the Dixie Fire boundary do not show any strong periodicity or discernible patterns (Figure 6). 
+
+Figure 6. Normalized Mule Deer Observations By County
+Changes in occurrence numbers during the Dixie Fire period do not differ significantly in magnitude from non-fire periods in other years.
+
+Figure 7. Normalized Mule Deer Observations within the Dixie Fire Boundary Compared Across Years
+
 
 
 
@@ -47,7 +59,7 @@ NDVI data was downloaded using the geometries discussed above to facilitate exam
 4. Taylor, A. H., Harris, L. B., & Skinner, C. N. (2022). Severity patterns of the 2021 Dixie Fire exemplify the need to increase low-severity fire treatments in California's forests. Environmental Research Letters, 17. doi:10.1088/1748-9326/ac7735
 5. National Wildfire Coordinating Group. (2026, 10 14). NWGC Glossary of Wildland Fire, PMS 205. Retrieved from National Wildfire Coordinating Group: https://www.nwcg.gov/publications/pms205/nwcg-glossary-of-wildland-fire-pms-205
 6. Lareau, N. (2025). Plume Dynamics Drive Extreme Long-Range Spotting During California's Dixie Fire. Journal of Geophysical Research: Atmospheres, 130(9). doi:https://doi.org/10.1029/2024JD043167
-7. Wageningen University and Research Centre. (2026, 10 11). Measuring wildfire plumes to predict extreme fire behavior. Retrieved from PreventionWeb: https://www.preventionweb.net/news/measuring-wildfire-plumes-predict-extreme-fire-behaviour
+7. Wageningen University and Research Centre. (2026, 10 11). Measuring wildfire plumes to predict extreme fire behavior. Retrieved from Prevention Web: https://www.preventionweb.net/news/measuring-wildfire-plumes-predict-extreme-fire-behaviour
 8. Western Fire Chiefs Association. (2025, 1 22). History of California Wildfires. Retrieved from Western Fire Chiefs Association: https://wfca.com/wildfire-articles/history-of-california-wildfires/
 9. White, C. Q., Bush, J. P., & Sacks, B. N. (2023). Deer dietary responses to wildfire: Optimal foraging, individual specialization, or opportunism? Molecular Ecology. doi:10.1111/mec.17185
 10. Hill, S. C., & Figura, P. J. (2020). Migration and Seasonal Ranges of the Eastern Tehama deer herd in Northern California. California Fish and Wildlife, 106(2), 170-185.
