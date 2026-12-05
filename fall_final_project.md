@@ -63,8 +63,52 @@ Additionally, examining the mean occurrence values across the spring/summer mont
 ![Mule Deer Occurrence Distribution Across Areas](img/mule_deer_norm_occ_fire_bound_yr_compare_by_month.png "Mule Deer Occurrence Distribution Across Areas")
 >**Figure 8.** Normalized Mule Deer Observations within the Dixie Fire Boundary Compared Across Years
 
+Figure 9 provides insight into the movements of mule deer in the ETDH range over the course of the year. The data periods show differences in the years around the Dixie Fire as well as migratory dispersion during summer months and concentration during winter months. 
 
 
+<embed type ="text/html" src ="img/migration_plot_mule_deer.html" width="600" height="600">
+
+>**Figure 9.** Interactive Map of Mule Deer Presence
+Mule deer occurrences in county (and fire) areas represent deer migration movements over periods of interest around the Dixie Fire
+
+In addition to identifying areas where mule deer were present, it was desired to examine if the deer locations also showed correlation to the presence of vegetation. Thus, the collected NDVI data was mapped to the same areas, counties and fire boundary, for comparison. 
+
+Figure 10 shows the comparison of mean NDVI values over the mule deer occupancy months (April to August) for the periods of interest. The destruction of vegetation due to the Dixie Fire is not visible on the 2021 map due to the fact that the fire started in July and the period covers three and a half months without fire and a month and a half of fire burning in the area. The mean NDVI values for the same months in 2022 and 2023 show the impact to vegetation within the fire boundary. As the data period starts from six months after the containment of the fire, the imagery does not capture the full extend of damage to vegeation as it is expected that some regrowth occurred since the end of the fire activity. Figure 11 shows the change in NDVI values during and after the year of the fire compared to the mean values from the two years prior to the fire. This view shows more detail about the extent and severity of vegetation loss. 
+
+<embed type ="text/html" src ="img/ndvi_fire_bound_occ_season.html" width="600" height="600">
+
+>**Figure 10.** NDVI within Dixie Fire Boundary during Mule Deer Occupancy Season
+Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
+
+<embed type ="text/html" src ="img/ndvi_delta_fire_bound_occ_season.html" width="600" height="600">
+
+>**Figure 11.** NDVI difference within Dixie Fire Boundary during Mule Deer Occupancy Season (2019/2020 as baseline)
+Intensity of pink shows the severity of the vegetation loss due to fire.
+
+Figure 12 shows a similar comparison as Figure 10 except for the months of the Dixie Fire (July to October). This set of months more clearly shows the vegetation loss during 2021 because it is centered on the active fire period. 
+
+<embed type ="text/html" src ="img/ndvi_fire_bound_fire_season.html" width="600" height="600">
+
+>**Figure 12.** NDVI within Dixie Fire Boundary during the months of the Dixie Fire
+Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
+
+<embed type ="text/html" src ="img/ndvi_delta_fire_bound_fire_season.html" width="600" height="600">
+
+>**Figure 13.** NDVI difference within Dixie Fire Boundary during the months of the Dixie Fire (2019/2020 as baseline)
+Intensity of pink shows the severity of the vegetation loss due to fire.
+
+NDVI data was also plotted for the entire county dataset to be able to cross reference with the mule deer occurrence mapping. An example of this data for the month of August is in Figure 14. August was selected because it is a time period that overlaps both the mule deer occupancy season and the Dixie Fire active period. 
+
+These images show that while there are mule deer present in the areas with higher NDVI values, mule deer are also present in areas with lower NDVIs. This result suggests that there are other factors that contribute to the mule deer location selection. As discussed above, studies have been done about the migratory habits and flexibility of mule deer. It has been observed that contrary to behaviors observed in other ungulates, mule deer are particularly committed to their migratory routes and seasonal ranges, [12] which suggests that they may not adjust their locations based soley on the health or abundance of vegetation in their preferred habitats. 
+
+
+![Mule Deer Occurrence Distribution in August](img/migration_observations_counties.png "Mule Deer Occurrence Distribution in August")
+![NDVI in August](img/NDVI_august_counties.png "NDVI in August")
+>**Figure 14.** Comparison of Mule Deer Occurrences and NDVI measurements during the month of August
+Mule deer presence does not appear to be strictly tied to vegetation state, suggesting other contributing factors to mule deer habitat location.
+
+
+The Dixie Fire did impact mule deer observations in their summering grounds but impact to migration routes or numbers was not discernable from collected data. Mule deer were observed across multiple years within the area of the Dixie Fire Boundary during the months of April to August, consistent with the summer range in May through September and overlap of the fire boundary and the deer herd seasonal territory. No observations were reported during the fire months – likely attributable to both lack of observers allowed in the area and evacuation of resident animals due to the fire and smoke. The Dixie Fire was contained as mule deer were migrating to their wintering grounds, located largely outside the fire boundary, so animal observations would not be expected in the months immediately following the fire even without the fire event. Potential exists for fire impact to migratory routes and stop over locations, but determination would require tracking data of specific individuals rather than generalized observation numbers collected. A spike in mule deer numbers in the years immediately following the fire was observed as was a decrease in numbers in subsequent years. Both are consistent with referenced studies on fire impacts on mule deer.
 
 
 #### References
