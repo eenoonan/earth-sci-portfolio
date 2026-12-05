@@ -80,19 +80,19 @@ In addition to identifying areas where mule deer were present, it was desired to
 
 Figure 10 shows the comparison of mean NDVI values over the mule deer occupancy months (April to August) for the periods of interest. The destruction of vegetation due to the Dixie Fire is not visible on the 2021 map due to the fact that the fire started in July and the period covers three and a half months without fire and a month and a half of fire burning in the area. The mean NDVI values for the same months in 2022 and 2023 show the impact to vegetation within the fire boundary. As the data period starts from six months after the containment of the fire, the imagery does not capture the full extend of damage to vegeation as it is expected that some regrowth occurred since the end of the fire activity. Figure 11 shows the change in NDVI values during and after the year of the fire compared to the mean values from the two years prior to the fire. This view shows more detail about the extent and severity of vegetation loss. 
 
-<embed type ="text/html" src ="img/ndvi_fire_bound_occ_season.html" width="1800" height="500" align = "left">
+<embed type ="text/html" src ="img/ndvi_fire_bound_occ_season.html" width="1800" height="500">
 
 >**Figure 10.** NDVI within Dixie Fire Boundary during Mule Deer Occupancy Season
 Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
 
-<embed type ="text/html" src ="img/ndvi_delta_fire_bound_occ_season.html" width="1400" height="500" align = "left">
+<embed type ="text/html" src ="img/ndvi_delta_fire_bound_occ_season.html" width="1400" height="500">
 
 >**Figure 11.** NDVI difference within Dixie Fire Boundary during Mule Deer Occupancy Season (2019/2020 as baseline)
 Intensity of pink shows the severity of the vegetation loss due to fire.
 
 Figure 12 shows a similar comparison as Figure 10 except for the months of the Dixie Fire (July to October). This set of months more clearly shows the vegetation loss during 2021 because it is centered on the active fire period. 
 
-<embed type ="text/html" src ="img/ndvi_fire_bound_fire_season.html" width="1800" height="500" align = "left">
+<embed type ="text/html" src ="img/ndvi_fire_bound_fire_season.html" width="1800" height="500">
 
 >**Figure 12.** NDVI within Dixie Fire Boundary during the months of the Dixie Fire
 Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
