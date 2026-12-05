@@ -1,5 +1,10 @@
 ## Wildfire Impacts to Mule Deer Migration in California
 
+![Mule Deer](https://www.nps.gov/romo/learn/nature/images/MuleDeer_Cover_688x400.jpg?maxwidth=1300&maxheight=1300&autorotate=false&format=webp "Mule Deer")
+
+>Mule Deer (_Odocoileus hemionus_)  
+National Park Service (https://www.nps.gov/romo/learn/nature/mule_deer.htm)
+
 This project sought to answer the question: Did the Dixie Fire impact Mule Deer migration in northern California?
 
 The Dixie Fire occurred in northern California in 2021. The Dixie Fire started in Butte County, California and spread to four other counties: Plumas, Shasta, Lassen, and Tehama (Figure 1). Active for 104 days (13 Jul - 25 Oct 2021), it was the longest burning California wildfire in recent history. The Dixie Fire burned 963,309 acres, destroyed 1311 structures, and caused one fatality. [1] The fire was started when a tree fell into active power lines. [2] The Dixie Fire is listed by California Department of Forestry and Fire Protection (CALFIRE) as the second largest and the sixteenth most destructive fire in California recorded fire history. [3] The Dixie Fire was also the first fire with suppression costs greater than $500 million ($637 million). [4] 
@@ -12,6 +17,7 @@ There are a number of factors that contributed to the severity of the Dixie Fire
 The Dixie Fire is one of several recent "Mega fires" that have been characteristic of wildfire seasons in recent years. Per the Western Fire Chiefs Association, the earliest known wildfire in California history was in 1889. This fire burned around 300,000 acres and held the distinction of being the largest acreage burned in state history until 2018. [8] Since 2018, California wildfires have increased in frequency, size, and severity. With these increases, the impact to California wildlife has also grown. 
 
 <embed type ="text/html" src ="img/dixie_fire_map.html" width="600" height="600">
+
 >**Figure 2.** Map of Dixie Fire Boundary
 
 Deer are found throughout the state of California and as a result Mule deer are considered a “useful” study species for effects of wildfire due to their abundance and distribution across many forest ecosystems. [9] They are often highlighted as a representative species for identifying habitat and wildlife impacts and management considerations. Mule deer (_Odocoileus hemionus_) are the primary species of deer observed in California. There are several subspecies of mule deer and specifically two subspecies of mule deer found in northern California, _Odocoileus hemionus columbianus_ or Columbian black-tailed deer and _Odocoileus hemionus hemionus_ called Rocky Mountain mule deer or sometimes just mule deer. The footprint of the Dixie Fire overlaps with the same counties that encompass the habitat of the East Tehama deer herd (ETDH). (Figure 3) The ETDH is primarily comprised of the black-tailed deer subspecies and also California's largest migratory population of deer. 
@@ -129,4 +135,5 @@ The Dixie Fire did impact mule deer observations in their summering grounds but 
 16. OpenStreetMap contributors. (2026). OpenStreetMap database [Data sets for California, Nevada, and their counties pulled using OSMnx library in 2026-11]. OpenStreetMap Foundation. Available under the Open Data Commons Open Database License (ODbL) at https://www.openstreetmap.org
 17.  Boeing, G. (2025). Modeling and Analyzing Urban Networks and Amenities with OSMnx. Geographical Analysis, 57(4), 567–577. doi.org
 18. AppEEARS Team. (2026). Application for Extracting and Exploring Analysis Ready Samples (AppEEARS). Ver. 3.137. NASA EOSDIS Land Processes Distributed Active Archive Center (LP DAAC), USGS/Earth Resources Observation and Science (EROS) Center, Sioux Falls, South Dakota, USA. Accessed November 14, 2026. https://appeears.earthdatacloud.nasa.gov 
+19. National Park Service (2018). Mule Deer. Retrieved from National Park Service: https://www.nps.gov/romo/learn/nature/mule_deer.htm. 
 

@@ -1,7 +1,8 @@
 ## Climate Change: Death Valley National Park
 
 ![Death Valley Sand Dunes California](img/Death_Valley.jpeg "Death Valley Dunes")
->**Figure 1.** *Death Valley Sand Dunes California*
+>**Figure 1.** *Death Valley Sand Dunes California* 
+(Erin Noonan, 2021)
 
 There are a variety of climate change indicators available to the average observer. 
 Temperature is one of the most persistent measures of climate change, because it is always available to be measured. Furthermore, most people have a reliable frame of reference for temperature 
