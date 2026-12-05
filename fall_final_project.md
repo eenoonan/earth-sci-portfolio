@@ -92,12 +92,12 @@ Intensity of pink shows the severity of the vegetation loss due to fire.
 
 Figure 12 shows a similar comparison as Figure 10 except for the months of the Dixie Fire (July to October). This set of months more clearly shows the vegetation loss during 2021 because it is centered on the active fire period. 
 
-<embed type ="text/html" src ="img/ndvi_fire_bound_fire_season.html" width="2000" height="500">
+<embed type ="text/html" src ="img/ndvi_fire_bound_fire_season.html" width="1800" height="500">
 
 >**Figure 12.** NDVI within Dixie Fire Boundary during the months of the Dixie Fire
 Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
 
-<embed type ="text/html" src ="img/ndvi_delta_fire_bound_fire_season.html" width="2000" height="500">
+<embed type ="text/html" src ="img/ndvi_delta_fire_bound_fire_season.html" width="1500" height="500">
 
 >**Figure 13.** NDVI difference within Dixie Fire Boundary during the months of the Dixie Fire (2019/2020 as baseline)
 Intensity of pink shows the severity of the vegetation loss due to fire.
