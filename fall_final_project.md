@@ -12,7 +12,6 @@ There are a number of factors that contributed to the severity of the Dixie Fire
 The Dixie Fire is one of several recent "Mega fires" that have been characteristic of wildfire seasons in recent years. Per the Western Fire Chiefs Association, the earliest known wildfire in California history was in 1889. This fire burned around 300,000 acres and held the distinction of being the largest acreage burned in state history until 2018. [8] Since 2018, California wildfires have increased in frequency, size, and severity. With these increases, the impact to California wildlife has also grown. 
 
 <embed type ="text/html" src ="img/dixie_fire_map.html" width="600" height="600">
-
 >**Figure 2.** Map of Dixie Fire Boundary
 
 Deer are found throughout the state of California and as a result Mule deer are considered a “useful” study species for effects of wildfire due to their abundance and distribution across many forest ecosystems. [9] They are often highlighted as a representative species for identifying habitat and wildlife impacts and management considerations. Mule deer (_Odocoileus hemionus_) are the primary species of deer observed in California. There are several subspecies of mule deer and specifically two subspecies of mule deer found in northern California, _Odocoileus hemionus columbianus_ or Columbian black-tailed deer and _Odocoileus hemionus hemionus_ called Rocky Mountain mule deer or sometimes just mule deer. The footprint of the Dixie Fire overlaps with the same counties that encompass the habitat of the East Tehama deer herd (ETDH). (Figure 3) The ETDH is primarily comprised of the black-tailed deer subspecies and also California's largest migratory population of deer. 
@@ -66,7 +65,7 @@ Additionally, examining the mean occurrence values across the spring/summer mont
 Figure 9 provides insight into the movements of mule deer in the ETDH range over the course of the year. The data periods show differences in the years around the Dixie Fire as well as migratory dispersion during summer months and concentration during winter months. 
 
 
-<embed type ="text/html" src ="img/migration_plot_mule_deer.html" width="600" height="600">
+<embed type ="text/html" src ="img/migration_plot_mule_deer.html" width="400" height="1200">
 
 >**Figure 9.** Interactive Map of Mule Deer Presence
 Mule deer occurrences in county (and fire) areas represent deer migration movements over periods of interest around the Dixie Fire
