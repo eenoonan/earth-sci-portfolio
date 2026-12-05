@@ -12,6 +12,7 @@ The Dixie Fire occurred in northern California in 2021. The Dixie Fire started i
 ![Counties Impacted by and surrounding the Dixie Fire](img/counties_surr_dixie_fire_labeled.png "California Counties Impacted by Dixie Fire")
 >**Figure 1.** California Counties Impacted by Dixie Fire
 
+
 There are a number of factors that contributed to the severity of the Dixie Fire. The Dixie Fire occurred during the hottest recorded summer to date in 2021. The two years leading up to the fire were characterized by below average precipitation (<50%) and an early spring snowmelt, conditions which are recognized as contributory to rapid fire spread and extreme fire behavior. The Dixie Fire was categorized as a “plume-driven Mega fire.” [4] A plume-dominated wildland fire is defined as a “wildland fire whose activity id determined by the convection column” and the convection column is defined as “The rising column of gases, smoke, fly ash, particulates, and other debris produced by a fire. The column has a strong vertical component indicating that buoyant forces override the ambient surface wind.” [5] A plume-driven fire effectively creates its own weather and that weather can create situations where the plume can sustain existing burning areas and also extend the fire well beyond current boundaries by lofting embers away from the source fire. [6, 7]
 
 The Dixie Fire is one of several recent "Mega fires" that have been characteristic of wildfire seasons in recent years. Per the Western Fire Chiefs Association, the earliest known wildfire in California history was in 1889. This fire burned around 300,000 acres and held the distinction of being the largest acreage burned in state history until 2018. [8] Since 2018, California wildfires have increased in frequency, size, and severity. With these increases, the impact to California wildlife has also grown. 
@@ -20,10 +21,12 @@ The Dixie Fire is one of several recent "Mega fires" that have been characterist
 
 >**Figure 2.** Map of Dixie Fire Boundary
 
+
 Deer are found throughout the state of California and as a result Mule deer are considered a “useful” study species for effects of wildfire due to their abundance and distribution across many forest ecosystems. [9] They are often highlighted as a representative species for identifying habitat and wildlife impacts and management considerations. Mule deer (_Odocoileus hemionus_) are the primary species of deer observed in California. There are several subspecies of mule deer and specifically two subspecies of mule deer found in northern California, _Odocoileus hemionus columbianus_ or Columbian black-tailed deer and _Odocoileus hemionus hemionus_ called Rocky Mountain mule deer or sometimes just mule deer. The footprint of the Dixie Fire overlaps with the same counties that encompass the habitat of the East Tehama deer herd (ETDH). (Figure 3) The ETDH is primarily comprised of the black-tailed deer subspecies and also California's largest migratory population of deer. 
 
 ![Counties of ETDH Range](img/dixie_fire_plus_etdh_range.png "Eastern Tehama Deer Herd Range")
 >**Figure 3.** Overlap of the East Tehama deer herd ranges with the boundary of the Dixie Fire (2021)
+
 
 The ETDH is one of several migratory herds in California. Their winter range is in eastern Tehama and north-central Butte counties. They reside there from October to April. Their summer range is in eastern Tehama, western Plumas, northeastern Butte, northwestern Lassen, and southeastern Shasta counties. They are in residence in the summer range from May to September. Migration studies have shown fall migrations to span from late August to early November with stopovers falling mostly in September and the average migration period, including stopover time, taking 30 days. From the same study, spring migrations spanned from mid-March to late May with stopovers falling mostly in April and the average migration period taking 21 days. ETDH deer are noted to migrate longer distances than many other herds in California. The referenced study data saw migration distances averaging 69 km with specific routes ranging from 38 to 101 km. [10] 
 
@@ -40,6 +43,7 @@ The geographic boundary for the Dixie Fire was downloaded from the CAL FIRE / CA
 ![Dixie Fire Boundary and Adjacent Counties](img/fire_boundary_simple.png "Fire Boundary")
 >**Figure 4.** Selected counties impacted by the Dixie Fire and the adjacent counties
 
+
 Mule deer observations were downloaded from GBIF for the species _Odocoileus hemionus_ in the United States from 2019 to 2025. Mule deer observations were then filtered by assigning the geographic data from the selected California counties and the wildfire boundary. Observations were calculated for months (with year specified) and geographic regions. The data was normalized by date and region. The normalized occurrence data was then plotted by month and region (counties plus fire area) visualize the distribution and periodicity of mule deer presence within the regions (Figure 5). 
 
 
@@ -47,11 +51,13 @@ Mule deer observations were downloaded from GBIF for the species _Odocoileus hem
 >**Figure 5.** Mule Deer normalized occurrence totals by geographic region and month 
 Migratory behavior shows with the periodicity of occurrence values and changes to distributions across counties.
 
+
 Figure 6 shows the normalized occurrences for the fire boundary only. This plot shows that mule deer would only be expected to be present within the fire boundary between the months of April and August, which aligns with mule deer summer range of May through September. The plot also shows no reported observances of mule deer within the fire boundary during the months of the Dixie Fire (July through October). This is not unexpected though it is not possible to ascertain if the zero values are due to the evacuation of animals due to the fire or due to the fact that observers would not have been allowed within the fire boundary to attempt to collect observation data. Regardless of the cause, the data from the years around the fire year show that the observations for those months are not consistent with established patterns of observations. 
 
 ![Mule Deer Occurrence Distribution within Dixie Fire Boundary](img/norm_deer_occ_w_fire.png "Mule Deer Occurrence Distribution within Dixie Fire Boundary")
 >**Figure 6.** Mule deer normalized occurrence totals for the Dixie Fire boundary  
 Mule deer presence within the fire boundary only occurs during the spring and summer months.
+
 
 NDVI data was downloaded using the geometries discussed above to facilitate examination of NDVI values within and outside of the fire boundary. The data selected also covered the period of 2019 to 2025 to align with the animal observation data. 
 
@@ -63,10 +69,12 @@ Examination of the mule deer occurrences (normalized) across the primary countie
 >**Figure 7.** Normalized Mule Deer Observations By County
 Changes in occurrence numbers during the Dixie Fire period do not differ significantly in magnitude from non-fire periods in other years.
 
+
 Additionally, examining the mean occurrence values across the spring/summer months for the year groupings does not show any significant deviations, with the exception of lack of observations during the active fire time period. 
 
 ![Mule Deer Occurrence Distribution Across Areas](img/mule_deer_norm_occ_fire_bound_yr_compare_by_month.png "Mule Deer Occurrence Distribution Across Areas")
 >**Figure 8.** Normalized Mule Deer Observations within the Dixie Fire Boundary Compared Across Years
+
 
 Figure 9 provides insight into the movements of mule deer in the ETDH range over the course of the year. The data periods show differences in the years around the Dixie Fire as well as migratory dispersion during summer months and concentration during winter months. 
 
@@ -75,6 +83,7 @@ Figure 9 provides insight into the movements of mule deer in the ETDH range over
 
 >**Figure 9.** Interactive Map of Mule Deer Presence
 Mule deer occurrences in county (and fire) areas represent deer migration movements over periods of interest around the Dixie Fire
+
 
 In addition to identifying areas where mule deer were present, it was desired to examine if the deer locations also showed correlation to the presence of vegetation. Thus, the collected NDVI data was mapped to the same areas, counties and fire boundary, for comparison. 
 
@@ -85,10 +94,12 @@ Figure 10 shows the comparison of mean NDVI values over the mule deer occupancy 
 >**Figure 10.** NDVI within Dixie Fire Boundary during Mule Deer Occupancy Season
 Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
 
+
 <embed type ="text/html" src ="img/ndvi_delta_fire_bound_occ_season.html" width="1400" height="500">
 
 >**Figure 11.** NDVI difference within Dixie Fire Boundary during Mule Deer Occupancy Season (2019/2020 as baseline)
 Intensity of pink shows the severity of the vegetation loss due to fire.
+
 
 Figure 12 shows a similar comparison as Figure 10 except for the months of the Dixie Fire (July to October). This set of months more clearly shows the vegetation loss during 2021 because it is centered on the active fire period. 
 
@@ -97,10 +108,12 @@ Figure 12 shows a similar comparison as Figure 10 except for the months of the D
 >**Figure 12.** NDVI within Dixie Fire Boundary during the months of the Dixie Fire
 Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
 
+
 <embed type ="text/html" src ="img/ndvi_delta_fire_bound_fire_season.html" width="1400" height="500">
 
 >**Figure 13.** NDVI difference within Dixie Fire Boundary during the months of the Dixie Fire (2019/2020 as baseline)
 Intensity of pink shows the severity of the vegetation loss due to fire.
+
 
 NDVI data was also plotted for the entire county dataset to be able to cross reference with the mule deer occurrence mapping. An example of this data for the month of August is in Figure 14. August was selected because it is a time period that overlaps both the mule deer occupancy season and the Dixie Fire active period. 
 
