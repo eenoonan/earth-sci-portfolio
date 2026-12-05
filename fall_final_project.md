@@ -85,7 +85,7 @@ Figure 10 shows the comparison of mean NDVI values over the mule deer occupancy 
 >**Figure 10.** NDVI within Dixie Fire Boundary during Mule Deer Occupancy Season
 Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
 
-<embed type ="text/html" src ="img/ndvi_delta_fire_bound_occ_season.html" width="2000" height="500">
+<embed type ="text/html" src ="img/ndvi_delta_fire_bound_occ_season.html" width="1200" height="500" align = "left">
 
 >**Figure 11.** NDVI difference within Dixie Fire Boundary during Mule Deer Occupancy Season (2019/2020 as baseline)
 Intensity of pink shows the severity of the vegetation loss due to fire.
@@ -97,7 +97,7 @@ Figure 12 shows a similar comparison as Figure 10 except for the months of the D
 >**Figure 12.** NDVI within Dixie Fire Boundary during the months of the Dixie Fire
 Pink within the fire boundary shows vegetation loss due to the Dixie Fire. Green within the boundary after 2021 shows the recovery and regrowth from the vegetation loss. 
 
-<embed type ="text/html" src ="img/ndvi_delta_fire_bound_fire_season.html" width="1500" height="500">
+<embed type ="text/html" src ="img/ndvi_delta_fire_bound_fire_season.html" width="1200" height="500">
 
 >**Figure 13.** NDVI difference within Dixie Fire Boundary during the months of the Dixie Fire (2019/2020 as baseline)
 Intensity of pink shows the severity of the vegetation loss due to fire.
