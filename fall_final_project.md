@@ -71,7 +71,7 @@ Additionally, examining the mean occurrence values across the spring/summer mont
 Figure 9 provides insight into the movements of mule deer in the ETDH range over the course of the year. The data periods show differences in the years around the Dixie Fire as well as migratory dispersion during summer months and concentration during winter months. 
 
 
-<embed type ="text/html" src ="img/migration_plot_mule_deer.html" width="1200" height="400">
+<embed type ="text/html" src ="img/migration_plot_mule_deer.html" width="2000" height="500">
 
 >**Figure 9.** Interactive Map of Mule Deer Presence
 Mule deer occurrences in county (and fire) areas represent deer migration movements over periods of interest around the Dixie Fire
