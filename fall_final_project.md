@@ -155,7 +155,7 @@ Mule deer were observed across multiple years within the area of the Dixie Fire 
 19.  Boeing, G. (2025). Modeling and Analyzing Urban Networks and Amenities with OSMnx. Geographical Analysis, 57(4), 567–577. doi.org
 20. AppEEARS Team. (2026). Application for Extracting and Exploring Analysis Ready Samples (AppEEARS). Ver. 3.137. NASA EOSDIS Land Processes Distributed Active Archive Center (LP DAAC), USGS/Earth Resources Observation and Science (EROS) Center, Sioux Falls, South Dakota, USA. Accessed November 14, 2026. https://appeears.earthdatacloud.nasa.gov 
 
-[Link to the python code supporting this analysis](final_project_notebook.html)
+[Link to the python code supporting this analysis](img/final_project_notebook.html)
 
 
 [Return to Main Page](index.md)
