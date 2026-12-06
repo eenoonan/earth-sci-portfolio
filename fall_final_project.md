@@ -168,5 +168,6 @@ Mule deer were observed across multiple years within the area of the Dixie Fire 
 
 [Link to the python code supporting this analysis](img/final_project_notebook.html)
 
+[Link to project GitHub Repository](https://github.com/eenoonan/earth_analytics_bc_final_project)
 
 [Return to Main Page](index.md)
