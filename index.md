@@ -54,6 +54,22 @@ The Snow Goose (Anser caerulescens) is a migratory species native primarily to N
   <figcaption align="center"><b>The number of ecoregions with snow goose occurrences fluctuate with their migratory behavior </b></figcaption>
 </figure><p></p>
 
+______
+
+##### Final Project: Wildfire Impacts to Mule Deer Migration in California
+*Adapt one of the coding assignments to complete a new analysis*
+
+This project sought to answer the question: Did the Dixie Fire impact Mule Deer migration in northern California?
+
+The Dixie Fire occurred in northern California in 2021 and burned across five counties. It was the longest burning California wildfire in recent history at 104 days and it burned 963,309 acres. Mule deer (_Odocoileus hemionus_) are the primary species of deer observed in California. One frequently studied and observed migratory herd, the East Tehama Deer Herd, resides and migrates within the same counties where the Dixie Fire occurred. 
+The data evaluated supports the idea that the Dixie Fire did impact mule deer in 2021, however, impacts to migration routes, numbers, or range selection cannot be extracted from the data collected and analysis conducted. See more details [here](fall_final_project.md).
+
+<figure>
+  <img src = "img/migration_observations_counties.png" alt = "Mule Deer Occurrence Distribution in August">
+  <img src = "img/NDVI_august_counties.png" alt = "NDVI in Mule Deer Ranges in August">
+  
+  <figcaption align="center"><b>Comparison of Mule Deer occurrences in Northern California with NDVI values for the same areas and time periods</b></figcaption>
+</figure><p></p>
 ----
 
 #### Contact Information
